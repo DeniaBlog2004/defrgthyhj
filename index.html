@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Danil Vetchenko | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Montserrat',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0b0b10;
+color:#fff;
+overflow-x:hidden;
+}
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 60px;
+z-index:1000;
+backdrop-filter:blur(12px);
+background:rgba(0,0,0,0.4);
+}
+
+nav h1{font-size:20px;font-weight:800;}
+
+nav ul{display:flex;gap:25px;list-style:none;}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+opacity:0.8;
+transition:0.3s;
+}
+
+nav ul li a:hover{
+opacity:1;
+color:#ff2e63;
+}
+
+.btn{
+padding:10px 18px;
+border-radius:25px;
+border:none;
+background:#ff2e63;
+color:white;
+cursor:pointer;
+font-weight:600;
+}
+
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:120px 60px;
+flex-wrap:wrap;
+}
+
+.hero-text{max-width:600px;}
+
+.hero-text h2{font-size:42px;opacity:0.8;}
+.hero-text h1{font-size:64px;font-weight:800;margin:10px 0;}
+.hero-text span{color:#ff2e63;}
+.hero-text p{margin-top:15px;line-height:1.6;opacity:0.8;}
+
+.hero img{
+width:420px;
+border-radius:20px;
+box-shadow:0 0 60px rgba(255,46,99,0.3);
+}
+
+section{padding:100px 60px;}
+
+.title{font-size:38px;margin-bottom:20px;}
+
+.about{
+display:flex;
+gap:60px;
+align-items:center;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.about img{
+width:320px;
+border-radius:20px;
+object-fit:cover;
+}
+
+.about-text{max-width:500px;}
+
+.about-text p{
+line-height:1.8;
+opacity:0.8;
+margin-top:10px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:#15151d;
+padding:25px;
+border-radius:15px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 30px rgba(255,46,99,0.2);
+}
+
+.cert-images{
+display:flex;
+gap:10px;
+margin-top:15px;
+}
+
+.cert-images img{
+width:100%;
+max-width:120px;
+border-radius:10px;
+object-fit:cover;
+}
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+}
+
+.project{
+background:#15151d;
+border-radius:15px;
+overflow:hidden;
+transition:0.3s;
+}
+
+.project img{
+width:100%;
+height:180px;
+object-fit:cover;
+}
+
+.project:hover{transform:scale(1.03);}
+
+.project-content{padding:15px;}
+
+.contact{text-align:center;}
+.contact p{opacity:0.8;margin-top:10px;}
+
+footer{text-align:center;padding:40px;opacity:0.5;}
+
+</style>
+</head>
+<body>
+
+<nav>
+<h1>Portfolio</h1>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+<button class="btn" onclick="scrollToContact()">Hire Me</button>
+</nav>
+
+<section id="home" class="hero">
+<div class="hero-text">
+<h2>Привет, меня зовут</h2>
+<h1>Данил <span>Ветченко</span></h1>
+<p>Я студент Амурского педагогического колледжа. Занимаюсь веб-разработкой и созданием Telegram-ботов на Python.</p>
+<button class="btn" onclick="scrollToContact()">Связаться</button>
+</div>
+<img src="img/photo.png">
+</section>
+
+<section id="about" class="about">
+<img src="img/photo2.png">
+<div class="about-text">
+<h2 class="title">Обо мне</h2>
+<p>
+Я начинающий разработчик, который активно развивается в сфере IT. Изучаю веб-технологии, backend-разработку и создание ботов. Работаю над реальными проектами и постоянно повышаю уровень своих навыков.
+</p>
+</div>
+</section>
+
+<section id="services">
+<h2 class="title">Навыки</h2>
+<div class="cards">
+<div class="card">
+<h3>Web Development</h3>
+<p>HTML, CSS, JavaScript — создание современных сайтов.</p>
+</div>
+<div class="card">
+<h3>Python</h3>
+<p>Telegram-боты, автоматизация и backend.</p>
+</div>
+<div class="card">
+<h3>Database</h3>
+<p>SQL и работа с базами данных.</p>
+</div>
+</div>
+</section>
+
+<section id="achievements">
+<h2 class="title">Грамоты</h2>
+<div class="cards">
+
+<div class="card">
+<h3>1 курс</h3>
+<div class="cert-images">
+<img src="img/cert1a.jpg">
+<img src="img/cert1b.jpg">
+</div>
+</div>
+
+<div class="card">
+<h3>2 курс</h3>
+<div class="cert-images">
+<img src="img/cert2a.jpg">
+<img src="img/cert2b.png">
+</div>
+</div>
+
+<div class="card">
+<h3>3 курс</h3>
+<div class="cert-images">
+<img src="img/cert3a.png">
+<img src="img/cert3b.jpg">
+</div>
+</div>
+
+<div class="card">
+<h3>4 курс</h3>
+<div class="cert-images">
+<img src="img/cert4a.png">
+<img src="img/cert4b.png">
+</div>
+</div>
+
+</div>
+</section>
+
+<section id="projects">
+<h2 class="title">Проекты</h2>
+<div class="projects">
+<div class="project">
+<img src="img/p1.png">
+<div class="project-content">
+<h3>Telegram Bot</h3>
+<p>Бот для автоматизации задач.</p>
+</div>
+</div>
+
+<div class="project">
+<img src="img/p2.png">
+<div class="project-content">
+<h3>Portfolio Website</h3>
+<p>Современный сайт-портфолио.</p>
+</div>
+</div>
+
+<div class="project">
+<img src="img/p3.png">
+<div class="project-content">
+<h3>Database System</h3>
+<p>Система управления данными.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h2 class="title">Контакты</h2>
+<p>Email: d9726786@gmail.ru</p>
+<p>Telegram: @danny_the_boss</p>
+<p>VK: vk.com/danny_the_boss</p>
+</section>
+
+<footer>
+© 2026 Danil Vetchenko
+</footer>
+
+<script>
+function scrollToContact(){
+document.getElementById("contact").scrollIntoView({behavior:"smooth"});
+}
+</script>
+
+</body>
+</html>
